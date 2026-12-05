@@ -1,49 +1,48 @@
-# Computer Vision & OpenCV Projects
+﻿# Virtual Painting Using Computer Vision
 
-A collection of real-time Computer Vision applications developed using Python, OpenCV, and MediaPipe.
+An interactive virtual painting application developed using Python, OpenCV, and MediaPipe.
 
-## Projects
+## Features
 
-### 1. Virtual Painting
-A gesture-based virtual painting application that allows users to draw on a virtual canvas using hand movements.
-
-**Technologies:** Python, OpenCV, MediaPipe, NumPy
-
-### 2. Hand Tracking
-A real-time hand tracking application that detects and visualizes 21 hand landmarks using a webcam.
-
-**Technologies:** Python, OpenCV, MediaPipe, NumPy
-
-## Repository Structure
-
-```text
-Computer-Vision-OpenCV/
-├── Virtual-Painting/
-│   ├── virtual_paint.py
-│   ├── requirements.txt
-│   └── README.md
-├── Hand-Tracking/
-│   ├── hand_tracking.py
-│   ├── requirements.txt
-│   └── README.md
-├── .gitignore
-└── README.md
-```
+- Real-time hand tracking
+- Gesture-based drawing
+- Multiple colour selection
+- Brush and eraser tools
+- Emoji drawing
+- 19 shape drawing options
+- Undo functionality
+- Save artwork
 
 ## Technologies Used
+
 - Python
 - OpenCV
 - MediaPipe
 - NumPy
+- Pillow
 
-## Learning Goals
-- Real-time computer vision
-- Hand landmark detection
-- Gesture-based interaction
-- Image processing
-- Human-computer interaction
+## Installation
+
+Clone the repository:
+
+    git clone https://github.com/Jayasri-robotics/virtual-painting.git
+
+Install dependencies:
+
+    pip install -r requirements.txt
+
+Download hand_landmarker.task from:
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+
+Place the model inside the Virtual-Painting folder.
+
+## Run
+
+    python Virtual-Painting/virtual_paint.py
 
 ## Author
-Jayasri
 
+Jayasri Datchinamoorthy
 Robotics and Automation Engineering Student
+
+GitHub: https://github.com/Jayasri-robotics

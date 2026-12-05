@@ -1,6 +1,8 @@
 ﻿__pycache__/
 *.pyc
-.venv/
-virtualPaintEnv/
-handTrackingEnv/
+*.exe
 *.task
+handTrackingEnv/
+venv/
+.env
+saved_artwork/

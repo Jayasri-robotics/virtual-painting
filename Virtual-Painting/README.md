@@ -54,3 +54,6 @@ python virtual_paint.py
 Jayasri
 
 Robotics and Automation Engineering Student
+## Hand Tracking Model Setup
+
+Download [hand_landmarker.task](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task) from MediaPipe and place it in the same folder as virtual_paint.py before running the project.

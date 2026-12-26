@@ -1,10 +1,12 @@
 ﻿# Virtual Painting System
 
-A real-time, gesture-controlled virtual painting application built using Python, OpenCV and MediaPipe. The system allows users to draw, select colors, adjust tools and create shapes using hand gestures captured through a webcam.
+A real-time, gesture-controlled virtual painting system built with Python, OpenCV, and MediaPipe. The application uses webcam-based hand tracking to let users draw, select colors, adjust brush and eraser sizes, create shapes, and stamp emojis on a digital canvas.
 
 ## Project Overview
 
-This project explores human-computer interaction through computer vision and hand landmark tracking. It translates hand gestures into drawing commands, enabling users to interact with a digital canvas without a physical mouse or touchscreen.
+The system explores touchless human-computer interaction (HCI) using computer vision and hand landmark detection. It processes webcam frames, tracks finger positions, and maps recognized gestures to drawing and tool-selection commands.
+
+The interactive interface combines a color palette, brush and eraser tools, shape previews, emoji selection, undo, and PNG artwork saving in a single application. Users can interact with the canvas without a physical mouse or touchscreen.
 
 ## Key Features
 
@@ -55,10 +57,19 @@ This project explores human-computer interaction through computer vision and han
 ## Project Structure
 
 ```text
-Virtual-Painting/
-├── virtual_paint.py
+virtual-painting/
+├── README.md
 ├── requirements.txt
-└── README.md
+└── Virtual-Painting/
+    ├── virtual_paint.py
+    ├── README.md
+    └── docs/
+        └── screenshots/
+            ├── image-13.webp
+            ├── image-21.webp
+            ├── image-27.webp
+            ├── sample-artwork.png
+            └── handwriting-artwork.png
 ```
 
 ## Installation
@@ -67,23 +78,24 @@ Virtual-Painting/
 
 ```bash
 git clone https://github.com/Jayasri-robotics/virtual-painting.git
-```
-
-### 2. Navigate to the project folder
-
-```bash
 cd virtual-painting
 ```
 
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
+### 3. Navigate to the application folder
+
+```bash
+cd Virtual-Painting
+```
+
 ### 4. Download the hand tracking model
 
-Download [hand_landmarker.task](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task) and place it in the project folder alongside `virtual_paint.py`.
+Download [hand_landmarker.task](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task) and place it alongside `virtual_paint.py` in the `Virtual-Painting` folder.
 
 ### 5. Run the application
 
@@ -93,12 +105,17 @@ python virtual_paint.py
 
 ## Requirements
 
-- Python
-- Webcam
-- OpenCV
-- MediaPipe
-- NumPy
-- Pillow
+- Python 3
+- A webcam
+- A computer with a supported operating system
+- MediaPipe Hand Landmarker model (`hand_landmarker.task`)
+- Python dependencies listed in `requirements.txt`
+
+Install the Python dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
 
 ## 📸 Application Screenshots
 

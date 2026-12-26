@@ -154,5 +154,7 @@ Functional prototype with real-time gesture recognition and interactive drawing 
 
 ## Author
 
-Jayasri  
+**Jayasri**  
 Robotics and Automation Engineering Student
+
+[GitHub Profile](https://github.com/Jayasri-robotics)

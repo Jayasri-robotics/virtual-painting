@@ -104,25 +104,25 @@ python virtual_paint.py
 
 ### Application Dashboard
 
-![Application Dashboard](docs/screenshots/image-13.webp)
+![Application Dashboard](Virtual-Painting/docs/screenshots/image-13.webp)
 
 ### Emoji Picker
 
-![Emoji Picker](docs/screenshots/image-21.webp)
+![Emoji Picker](Virtual-Painting/docs/screenshots/image-21.webp)
 
 ### Shape Picker
 
-![Shape Picker](docs/screenshots/image-27.webp)
+![Shape Picker](Virtual-Painting/docs/screenshots/image-27.webp)
 
 ## 🎨 Sample Artwork
 
 ### Shape and Emoji Composition
 
-![Sample Artwork](docs/screenshots/sample-artwork.png)
+![Sample Artwork](Virtual-Painting/docs/screenshots/sample-artwork.png)
 
 ### Handwriting and Emoji Stamping
 
-![Handwriting Artwork](docs/screenshots/handwriting-artwork.png)
+![Handwriting Artwork](Virtual-Painting/docs/screenshots/handwriting-artwork.png)
 
 ## Project Status
 
